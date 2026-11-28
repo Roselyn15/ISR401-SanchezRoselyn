@@ -1,7 +1,9 @@
 ﻿\label{sec:comparacion}
 \subsection{Criterio, escala y límite de cada técnica}
 
-MoSCoW prioriza por viabilidad y obligatoriedad en escala M/S/C/W (4/3/2/1 en el cálculo): dio 10 M, 6 S, 3 C y 1 W, con 114 h (57\,\%) en Must; sus horas son estimaciones del analista informadas por la ponderación previa. Kano mide satisfacción e insatisfacción con M/O/A/I/R/Q y los coeficientes SI y DI: cubre ocho características, K4, K7 y K8 resultan M y K3, K7 y K8 no tienen requisito votado; no produce un orden de los veinte requisitos. La votación ponderada reparte 100 puntos por boleta entre tres boletas y genera el orden numérico; su límite es el patrón de V2 en 15 de 20 requisitos y el $\rho=0{,}4811$ de V4.
+\begin{sloppypar}
+MoSCoW prioriza por viabilidad y obligatoriedad en escala M/S/C/W (4/3/2/1 en el cálculo): dio 8 M, 6 S, 5 C y 1 W, con 114 h (57\,\%) en Must; sus horas son estimaciones del analista informadas por la ponderación previa. Kano mide satisfacción e insatisfacción con M/O/A/I/R/Q y los coeficientes SI y DI: cubre ocho características, K4, K7 y K8 resultan M y K3, K7 y K8 no tienen requisito votado; no produce un orden de los veinte requisitos. La votación ponderada reparte 100 puntos por boleta entre tres boletas y genera el orden numérico; su límite es el patrón de V2 en 15 de 20 requisitos y el $\rho=0{,}4811$ de V4.
+\end{sloppypar}
 
 \subsection{Correlación de rangos}
 
@@ -65,6 +67,30 @@ K5 & I & --- sin requisito & --- & --- \\
 
 Las filas con ``---'' no tienen requisito en el catálogo votado, por lo que no se les asigna MoSCoW ni rango. Este orden agrupa ocho características Kano, no constituye un tercer orden completo de los veinte requisitos.
 
+La Tabla~\ref{tab:posiciones} muestra la posición Kano (de 8, según SI/DI), la clase MoSCoW y el rango de voto (de 20).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Posición Kano, clase MoSCoW y rango de votación de los requisitos vinculados.}
+\label{tab:posiciones}
+\scriptsize
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Requisito & Kano & Pos. Kano (de 8) & MoSCoW & Rango voto (de 20) \\
+\midrule
+R01 & K1 & 5 & M & 2 \\
+R02 & K2 & 6 & S & 9 \\
+R04 & K4 & 3 & M & 12 \\
+R06 & K4 & 3 & M & 6 \\
+R10 & K6 & 7 & M & 2 \\
+R13 & K4 & 3 & S & 13 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+K4 (posición 3) no coincide con los rangos 12 y 13 de R04 y R13; K6 (posición 7) sí con R10 Must, rango 2. Las escalas no son comparables posición a posición, por lo que no se calcula $\rho$ con Kano.
+
 El resultado es $\rho = 0{,}7613$ con $n=20$. El valor indica una asociación positiva alta; la etiqueta \textbf{correlación moderada-alta} se usa solo de forma orientativa porque el kit no establece un umbral de corte. Las técnicas coinciden en la tendencia general, con desplazamientos puntuales.
 
 \begin{itemize}
@@ -72,7 +98,7 @@ El resultado es $\rho = 0{,}7613$ con $n=20$. El valor indica una asociación po
   \item \emph{Discrepancias}:
   \begin{itemize}
     \item R04 es Must pero quedó en el rango 12 (13 puntos), el más bajo de su grupo. \emph{Hipótesis no verificada}: los votantes pudieron valorar más la protección de datos y la disponibilidad que el registro manual, que además se solapa parcialmente con R13 en el quiosco. No hay notas ni entrevistas que confirmen la causa.
-    \item R03 (Could, rango 6, 18 puntos) y R18 (Could, rango 11, 14 puntos) igualan o superan a varios Must. \emph{Hipótesis no verificada}: el enunciado corto de R03 (``rápida'') es fácil de valorar sin una prueba de carga; R18, aunque figura como Could, supera solo a R04 dentro de los Must y su puntuación relativamente alta podría explicarse porque la integración con facturación evita el registro duplicado de cobros, un beneficio visible para el personal administrativo.
+    \item R03 (Could, rango 6, 18 puntos) empata con los Must R06 y R19 y supera al Must R04 (13 puntos); R18 (Could, rango 11, 14 puntos) solo supera a R04 dentro del grupo Must. \emph{Hipótesis no verificada}: el enunciado corto de R03 (``rápida'') es fácil de valorar sin una prueba de carga; la puntuación relativamente alta de R18 podría explicarse porque la integración con facturación evita el registro duplicado de cobros, un beneficio visible para el personal administrativo.
     \item R02 y R12 (Should, rango 9, 15 puntos) quedan por debajo de Could como R03. \emph{Hipótesis no verificada}: los recordatorios y el cierre automático de sesión se perciben como controles complementarios y no como bloqueantes de la atención.
   \end{itemize}
   \item \emph{Brechas Kano}: K3 (triaje), K7 (calificación) y K8 (medicamentos) son categorías O/M sin requisito en el catálogo votado; se documentan para la siguiente iteración. K5 (módulos) es indiferente y no se le atribuye relación directa con R11 ni R16.

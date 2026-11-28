@@ -6,6 +6,7 @@
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{float}
+\usepackage{placeins}
 \usepackage[hidelinks]{hyperref}
 \setlength{\textfloatsep}{6pt}
 \setlength{\intextsep}{4pt}
@@ -17,41 +18,57 @@ Ingeniería de Requerimientos (ISR-401), UTEQ}
 \date{Noviembre de 2026}
 
 \begin{document}
+\renewcommand{\baselinestretch}{0.96}\selectfont
 \maketitle
 
 \section{Dominio y requisitos}
+La redacción normativa de los enunciados sigue las cláusulas 5.2.4 a 5.2.8 de
+ISO/IEC/IEEE 29148:2018~\cite{iso29148}, citada únicamente como apoyo a la
+redacción; el catálogo y las prioridades proceden de los datos recogidos.
 \input{secciones/tabla_requisitos}
+% \FloatBarrier
 
 \section{Priorización con MoSCoW}
 \input{secciones/02_moscow}
+% \FloatBarrier
 
 \section{Instrumento Kano}
 \input{secciones/03_instrumento_kano}
+% \FloatBarrier
 
 \section{Boletas de votación ponderada}
 \input{secciones/04_instrumento_votacion}
+% \FloatBarrier
 
 \section{Clasificación Kano}
 \input{secciones/05_resultados_kano}
+% \FloatBarrier
 
 \section{Orden de votación ponderada}
 \input{secciones/06_resultados_votacion}
+% \FloatBarrier
 
 \section{Comparación de técnicas}
 \input{secciones/07_comparacion}
+\FloatBarrier
 
 \section{Decisión final}
 \input{secciones/08_decision}
+% \FloatBarrier
 
 \section{Declaración de uso de inteligencia artificial}
 \begin{sloppypar}
-En este trabajo se usó IA para la revisión ortográfica y la corrección de errores de compilación. Claude Sonnet 5.5 (Anthropic, noviembre de 2026). Además, Claude revisó el repositorio, señaló errores, propuso un plan de mejora y sugirió el texto base de esta declaración. Los cambios posteriores a esa revisión se hicieron con OpenCode v2.4.2. También usé OpenCode para revisar posibles errores o falta de información.
+Durante este trabajo se utilizaron dos herramientas de inteligencia artificial como apoyo técnico, sin sustituir la recolección ni la validación de los datos reales. Se declara su intervención de forma completa, incluidos los cambios realizados después de las revisiones recibidas; el historial de commits conserva las versiones anteriores y no se ha reescrito.
 
-La definición de las ocho características Kano, la redacción de los veinte requisitos, la clasificación MoSCoW con su justificación, la aplicación del cuestionario a cinco participantes reales, la obtención de la tabla de ponderación y de las tres boletas de 100 puntos, la validación de los resultados y la decisión final fueron revisadas y asumidas por la estudiante. No se generaron participantes, respuestas ni votos artificiales. Los cálculos se comprobaron con procedimientos equivalentes sobre los veinte requisitos y se verificó manualmente el empate de la tabla Kano. Los scripts \texttt{clasificar\_kano.py} y \texttt{calcular\_spearman.py} quedan disponibles en \texttt{datos/}. Las referencias se revisaron contra la información disponible; la comprobación en línea se realizó para Pohl (2025), Laplante y Kassab (2022) y Mkpojiogu y Hashim (2016).
+\textbf{Claude} (Anthropic, modelo Claude Sonnet 5.5, noviembre de 2026) generó la estructura inicial del repositorio, las plantillas vacías de los archivos CSV, de la tabla de requisitos, de las boletas y del consentimiento informado; dio formato a las preguntas funcional y disfuncional de las ocho características Kano definidas por la estudiante; generó la herramienta \texttt{clasificar\_kano.py}; y ofreció orientación metodológica general. También revisó el repositorio, señaló errores, propuso un plan de mejora y sugirió el texto base de esta declaración.
+
+\textbf{OpenCode} (modelo Big Pickle, identificador \texttt{big-pickle}, noviembre de 2026) ayudó a adaptar el instrumento Kano y la boleta al dominio, escribió el script \texttt{calcular\_spearman.py} y las validaciones de los CSV, y redactó borradores de las secciones de resultados, comparación y decisión, además de revisar ortografía y corregir errores de compilación LaTeX. También revisó posibles errores o información faltante. La estudiante siguió los planes y las evaluaciones recibidas, incluida la evaluación y el plan de corrección de esta entrega, y cotejó cada recomendación con los datos antes de aceptarla.
+
+La definición de las ocho características Kano, la redacción de los veinte requisitos, la clasificación MoSCoW con su justificación, la aplicación del cuestionario a cinco participantes reales, la obtención de la tabla de ponderación y de las tres boletas de 100 puntos, la validación de los resultados y la decisión final fueron revisadas y asumidas por la estudiante. La estudiante revisó, corrigió y asumió los borradores y los scripts; no se generaron participantes, respuestas ni votos artificiales. Los cálculos se comprobaron con procedimientos equivalentes sobre los veinte requisitos y se verificó manualmente el empate de la tabla Kano. Las referencias se revisaron una a una; la comprobación en línea se realizó para Pohl (2025), Laplante y Kassab (2022), Mkpojiogu y Hashim (2016), ISO/IEC/IEEE 29148:2018 y la LOPDP~\cite{lopdp2021}.
 \end{sloppypar}
 
-\vspace*{-0.6cm}
+\vspace*{-1.0cm}
 \bibliographystyle{IEEEtran}
-{\footnotesize\bibliography{referencias}}
+{\scriptsize\bibliography{referencias}}
 
 \end{document}

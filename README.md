@@ -12,6 +12,7 @@ Ciencias de la Computación, Universidad Técnica Estatal de Quevedo.
 |---|---|---|
 | `FORM-TL-01/` | Taller formativo de tipos de requisitos | `main.tex` |
 | `TA-IND-01/` | Actividad sumativa: IEEE 29148 y tipos de requisitos de Shein | `main.tex` |
+| `TA-IND-02/` | Priorización de requisitos con MoSCoW, Kano y votación ponderada | `main.tex` |
 
 Cada carpeta contiene sus fuentes LaTeX, su bibliografía y el PDF compilado.
 
@@ -77,12 +78,22 @@ TA-IND-01/
 
 ## Uso de inteligencia artificial
 
-- **Herramienta:** asistente de IA OpenCode, modelo Big Pickle (noviembre de 2026).
-- **Propósito:** revisión ortográfica y gramatical, revisión del repositorio para
-  detectar errores o información faltante y corrección de errores de compilación.
-  Los enunciados, los datos, la estructura del documento y las decisiones finales
-  son de autoría de la estudiante.
-- **Declaración completa:** sección 8 de `TA-IND-01/main.tex`.
+- **Herramientas:** Claude (Anthropic, Sonnet 5.5) y OpenCode (Big Pickle /
+  `big-pickle`), noviembre de 2026.
+- **Propósito:** Claude apoyó la estructura inicial del repositorio, las
+  plantillas vacías de CSV, tablas, boletas y consentimiento, el formato de las
+  preguntas Kano, el script `clasificar_kano.py` y la orientación metodológica.
+  OpenCode ayudó a adaptar los instrumentos al dominio, escribió
+  `calcular_spearman.py` y las validaciones, redactó borradores de resultados,
+  comparación y decisión, revisó ortografía, corrigió errores de compilación y
+  revisó el repositorio para detectar errores o información faltante. La
+  estudiante siguió los planes y las evaluaciones recibidas, incluida la de esta
+  entrega, y verificó cada recomendación contra los datos.
+- **Autoría y verificación:** los enunciados, los datos reales, la clasificación,
+  la decisión final y las correcciones fueron revisados y asumidos por la
+  estudiante; no se generaron participantes, respuestas ni votos artificiales.
+- **Declaración completa:** sección de IA de `TA-IND-01/main.tex`,
+  `FORM-TL-01/main.tex` y sección 9 de `TA-IND-02/main.tex`.
 
 ### Prompts utilizados
 
@@ -152,4 +163,5 @@ python datos/calcular_spearman.py
 - El PDF de la tarea del SGA debe tener **una sola página** con los datos
   informativos y la URL del repositorio en una sola línea.
 - La fecha de cierre de TA-IND-01 es el **sábado 7 de noviembre de 2026, 23:59**.
+- La fecha de cierre de TA-IND-02 es el **sábado 28 de noviembre de 2026, 23:59**.
 

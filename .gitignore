@@ -8,3 +8,7 @@
 *.run.xml
 *.synctex.gz
 *.xdv
+
+# Evidencia original: solo se publica el manifiesto, nunca los archivos.
+TA-IND-02/evidencias/*
+!TA-IND-02/evidencias/MANIFIESTO.md

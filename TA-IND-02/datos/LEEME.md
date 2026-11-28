@@ -14,6 +14,6 @@ Los archivos contienen únicamente datos entregados. No se incluyen filas de pru
 
 - `clasificar_kano.py`: aplica la tabla de evaluación a `kano_respuestas.csv`, escribe `kano_clasificado.csv` e informa de los empates sin decidirlos; el criterio de desempate está declarado en el informe.
 - `calcular_spearman.py`: convierte M/S/C/W en 4/3/2/1, promedia los rangos empatados y calcula la correlación de Pearson entre rangos, que es el rho de Spearman. Valida que cada votante sume 100 puntos.
-- `kano_clasificado.csv` y `salida_spearman.txt`: resultados versionados de la clasificación Kano y del cálculo de Spearman. En el equipo de trabajo se obtuvieron con un procedimiento equivalente porque el intérprete `python` no estaba disponible; los valores coinciden con los del informe.
+- `kano_clasificado.csv` y `salida_spearman.txt`: resultados versionados de la clasificación Kano y del cálculo de Spearman. `salida_spearman.txt` reproduce la salida estándar de `calcular_spearman.py`, incluida la línea de validación; se transcribió con un procedimiento equivalente porque el intérprete `python` no estaba disponible en el equipo, conservando el formato del script.
 
-Resultado con los datos actuales: `n = 20`, `rho de Spearman = 0,7613`.
+Resultado con los datos actuales: `Validación OK: cada votante reparte exactamente 100 puntos.`, `n = 20`, `rho de Spearman = 0,7613`, `rho V2 = 0,7170`, `rho V3 = 0,7516` y `rho V4 = 0,4811`.

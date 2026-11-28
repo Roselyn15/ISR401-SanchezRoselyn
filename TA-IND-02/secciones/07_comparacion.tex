@@ -1,4 +1,8 @@
 ﻿\label{sec:comparacion}
+\subsection{Criterio, escala y límite de cada técnica}
+
+MoSCoW prioriza por viabilidad y obligatoriedad en escala M/S/C/W (4/3/2/1 en el cálculo): dio 10 M, 6 S, 3 C y 1 W, con 114 h (57\,\%) en Must; sus horas son estimaciones del analista informadas por la ponderación previa. Kano mide satisfacción e insatisfacción con M/O/A/I/R/Q y los coeficientes SI y DI: cubre ocho características, K4, K7 y K8 resultan M y K3, K7 y K8 no tienen requisito votado; no produce un orden de los veinte requisitos. La votación ponderada reparte 100 puntos por boleta entre tres boletas y genera el orden numérico; su límite es el patrón de V2 en 15 de 20 requisitos y el $\rho=0{,}4811$ de V4.
+
 \subsection{Correlación de rangos}
 
 La comparación usa los mismos veinte requisitos. MoSCoW se convierte en escala ordinal con $M=4$, $S=3$, $C=2$ y $W=1$. Los totales de las tres boletas se ordenan de mayor a menor. El coeficiente de Spearman se calcula como correlación de Pearson entre rangos promediados; el script \texttt{datos/calcular\_spearman.py} reproduce el cálculo, incluidos los valores por votante.
@@ -68,7 +72,7 @@ El resultado es $\rho = 0{,}7613$ con $n=20$. El valor indica una asociación po
   \item \emph{Discrepancias}:
   \begin{itemize}
     \item R04 es Must pero quedó en el rango 12 (13 puntos), el más bajo de su grupo. \emph{Hipótesis no verificada}: los votantes pudieron valorar más la protección de datos y la disponibilidad que el registro manual, que además se solapa parcialmente con R13 en el quiosco. No hay notas ni entrevistas que confirmen la causa.
-    \item R03 (Could, rango 6, 18 puntos) y R18 (Could, rango 11, 14 puntos) igualan o superan a varios Must. \emph{Hipótesis no verificada}: el enunciado corto de R03 (``rápida'') es fácil de valorar sin una prueba de carga, mientras que R18 depende de interfaces externas y su beneficio puede ser menos visible para quien vota.
+    \item R03 (Could, rango 6, 18 puntos) y R18 (Could, rango 11, 14 puntos) igualan o superan a varios Must. \emph{Hipótesis no verificada}: el enunciado corto de R03 (``rápida'') es fácil de valorar sin una prueba de carga; R18, aunque figura como Could, supera solo a R04 dentro de los Must y su puntuación relativamente alta podría explicarse porque la integración con facturación evita el registro duplicado de cobros, un beneficio visible para el personal administrativo.
     \item R02 y R12 (Should, rango 9, 15 puntos) quedan por debajo de Could como R03. \emph{Hipótesis no verificada}: los recordatorios y el cierre automático de sesión se perciben como controles complementarios y no como bloqueantes de la atención.
   \end{itemize}
   \item \emph{Brechas Kano}: K3 (triaje), K7 (calificación) y K8 (medicamentos) son categorías O/M sin requisito en el catálogo votado; se documentan para la siguiente iteración. K5 (módulos) es indiferente y no se le atribuye relación directa con R11 ni R16.

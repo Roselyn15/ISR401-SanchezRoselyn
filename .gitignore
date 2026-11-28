@@ -12,3 +12,6 @@
 # Evidencia original: solo se publica el manifiesto, nunca los archivos.
 TA-IND-02/evidencias/*
 !TA-IND-02/evidencias/MANIFIESTO.md
+
+# Archivo de trabajo local, no parte de la entrega.
+TA-IND-01/main_extracted.txt

@@ -43,7 +43,7 @@ Registros de formulario hechos por la estudiante el 28/11/2026. No son las respu
 | ENT-04 | `respuestas_ENT-04.csv` | 28/11/2026 20:06:20 (GMT-5) | `DAE99B0E30C2E6A5512804D40D92F0D2485A006410804DAEA52EEA62B30A98F5` |
 | ENT-05 | `respuestas_ENT-05.csv` | 28/11/2026 20:06:50 (GMT-5) | `3AA846FE96049A78027E97FF5BF21D248320555B2007C641CD3B42195735F239` |
 
-PDF de transcripción digital de las mismas respuestas (generados por programa el 27/11/2026, 22:35, GMT-5):
+PDF de transcripción digital asociados a los mismos códigos ENT-01 a ENT-05. Sus metadatos muestran como fecha de creación el 27/11/2026 a las 22:35 (GMT-5), mientras que los registros CSV correspondientes presentan marcas temporales del 28/11/2026 entre las 20:04 y las 20:06 (GMT-5). Existe una discrepancia entre ambas fechas y no se dispone de información suficiente para determinar su causa. Por tanto, la fecha de creación de los PDF no se considera evidencia del momento en que se registraron las respuestas:
 
 | Código | Archivo | SHA-256 |
 |---|---|---|

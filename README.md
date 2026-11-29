@@ -120,9 +120,9 @@ identificadores de requisito no se modificaron.
 - `TA-IND-02/main.pdf`: PDF compilado del informe.
 - `TA-IND-02/referencias.bib`: referencias en estilo IEEE.
 - `TA-IND-02/secciones/`: catálogo de 20 requisitos, clasificación MoSCoW con control de esfuerzo, instrumento y resultados Kano, ponderación, comparación y decisión.
-- `TA-IND-02/datos/`: respuestas reales de 5 participantes en `kano_respuestas.csv`, tres boletas oficiales (V2, V3 y V4) en `votacion.csv`, tabla previa de escala 3–5 en `ponderacion_escala3a5.csv`, clasificación en `moscow.csv`, guías y scripts.
-- `TA-IND-02/evidencias/MANIFIESTO.md`: metadatos (archivo, fecha, SHA-256) de la evidencia custodiada, sin datos personales.
-- `TA-IND-02/formatos/boleta_votacion_para_llenar.tex` y `.pdf`: boleta **en blanco** para que tres participantes reales repartan 100 puntos entre R01–R20; instrucciones en `TA-IND-02/formatos/LEEME.md`.
+- `TA-IND-02/datos/`: archivo `kano_respuestas.csv` con la transcripción digital de apoyo de cinco cuestionarios Kano, realizada el 28 de noviembre de 2026 a partir de la aplicación declarada del 27 de noviembre. Los registros originales de las respuestas no fueron conservados. También contiene `votacion.csv`, con los valores transcritos de las tres boletas impresas identificadas como V2, V3 y V4, disponibles mediante fotografías; no se dispone de marcas temporales que permitan establecer cuándo fueron completadas. Incluye además `ponderacion_escala3a5.csv`, `moscow.csv`, archivos de clasificación y scripts de cálculo.
+- `TA-IND-02/evidencias/MANIFIESTO.md`: manifiesto de las evidencias disponibles, con sus metadatos y las limitaciones de procedencia correspondientes.
+- `TA-IND-02/formatos/boleta_votacion_para_llenar.tex` y `.pdf`: plantilla de boleta en blanco para distribuir 100 puntos entre los requisitos R01–R20; instrucciones en `TA-IND-02/formatos/LEEME.md`.
 - `TA-IND-02/entrega.tex` y `TA-IND-02/entrega.pdf`: PDF de una página para el SGA.
 
 ### Compilador
